@@ -1,8 +1,9 @@
-Hi, I am Vasu. I am a BSc Data Science student at Memorial University in St. John's.
+Hi, I am Vasu Bhatia, a BSc Data Science student at Memorial University in St. John's.
 
-I mostly work with Python, SQL, and R from my statistics courses.
+I work mostly with Python and SQL. R and Excel from coursework.
 
-Project:
-- [employee-data-pipeline](https://github.com/Vasu121B/employee-data-pipeline): takes a messy employee spreadsheet, cleans it with Python and Pandas, loads it into SQLite, and answers questions with SQL. 5,150 rows in, 4,345 clean rows out.
+Projects (personal, synthetic data):
+- [employee-data-pipeline](https://github.com/Vasu121B/employee-data-pipeline): messy employee records cleaned with Python/Pandas, loaded into SQLite, questions answered with SQL. 5,150 rows in, 4,345 clean rows out.
+- [MUN student data](https://github.com/Vasu121B/employee-data-pipeline/tree/main/projects/mun-student-data): sample enrolment records, cleaning log, SQLite and SQL analysis. Sample data, not university work.
 
-I am looking for part-time desk, data entry, and data work in St. John's.
+Looking for part-time data / back-office work in St. John's during term, full-time in Spring 2027.
