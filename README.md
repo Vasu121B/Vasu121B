@@ -1,19 +1,13 @@
-Hi, I am Vasu Bhatia, a fourth-year BSc Data Science student at
-Memorial University in St. John's.
+Hi, I'm Vasu Bhatia. I'm in my fourth year of a BSc in Data Science at Memorial University in St. John's. I haven't graduated yet.
 
-I work mostly with Python and SQL. R and Excel from coursework.
+I work mostly with Python and SQL in personal projects. I've also used R and Excel in coursework.
 
-Personal projects using sample records:
+Personal projects:
 
-- [import-validator](https://github.com/Vasu121B/import-validator):
-  checks transaction records before they load and saves rejected rows
-  with the reason.
-- [employee-data-pipeline](https://github.com/Vasu121B/employee-data-pipeline):
-  cleans messy employee records with Python and Pandas, loads them
-  into SQLite, and queries them with SQL.
-- [student records project](https://github.com/Vasu121B/employee-data-pipeline/tree/main/projects/mun-student-data):
-  sample enrolment records with a cleaning log, SQLite and SQL
-  queries.
+- [import-validator](https://github.com/Vasu121B/import-validator): checks sample transaction records before import and saves the rejected rows to a separate file.
+- [employee-data-pipeline](https://github.com/Vasu121B/employee-data-pipeline): cleans sample employee records with Python and pandas, loads them into SQLite, and queries them with SQL.
+- Retail sales check: a personal project I keep locally. It is not on GitHub yet.
 
-Looking for part-time data or back-office work in St. John's during
-term, full-time in Spring 2027.
+I'm looking for part-time work in St. John's in data entry, admin support, operations support, or technical support. I can work up to 24 hours a week during term, and full-time from Spring 2027.
+
+LinkedIn: https://www.linkedin.com/in/vasubhatia01
