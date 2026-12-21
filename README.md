@@ -1,13 +1,27 @@
-Hi, I'm Vasu Bhatia. I'm in my fourth year of a BSc in Data Science at Memorial University in St. John's. I haven't graduated yet.
+Hi, I am Vasu Bhatia, a fourth-year BSc Data Science student at
+Memorial University in St. John's.
 
-I work mostly with Python and SQL in personal projects. I've also used R and Excel in coursework.
+I work mostly with Python and SQL. R and Excel from coursework.
 
 Personal projects:
 
-- [retail-sales-check](https://github.com/Vasu121B/retail-sales-check): checks public retail sales data with Python and SQL, and separates duplicates and cancelled rows before looking at revenue.
-- [import-validator](https://github.com/Vasu121B/import-validator): checks sample transaction records before import and saves the rejected rows to a separate file.
-- [employee-data-pipeline](https://github.com/Vasu121B/employee-data-pipeline): cleans sample employee records with Python and pandas, loads them into SQLite, and queries them with SQL.
+- [st-johns-metrobus-check](https://github.com/Vasu121B/st-johns-metrobus-check):
+  loaded the
+  Metrobus GTFS schedule (23 routes, 923 stops, 1,808 trips) into
+  SQLite, SQL for trips by day, route, and busiest stops, plus an
+  Excel dashboard. Sunday service is 42.6% of weekday service.
+- [retail-sales-check](https://github.com/Vasu121B/retail-sales-check):
+  cleaned 541,909 public UCI Online Retail invoice lines in Python,
+  then SQL in SQLite for revenue by month, product, and country.
+  November 2011 was biggest, about £1.50 million, and repeat
+  customers are 93.1% of known-customer revenue.
+- [retail-excel-dashboard](https://github.com/Vasu121B/retail-excel-dashboard):
+  the same summary
+  tables in Excel with live SUM, MAX, and INDEX/MATCH formulas,
+  two charts, and a Notes sheet. Built with Python openpyxl.
+- [import-validator](https://github.com/Vasu121B/import-validator):
+  checks sample transaction records from CSV, JSON, and XML before
+  they load into SQLite, and saves rejected rows with the reason.
 
-I'm looking for part-time work in St. John's in data entry, admin support, operations support, or technical support. I can work up to 24 hours a week during term, and full-time from Spring 2027.
-
-LinkedIn: https://www.linkedin.com/in/vasubhatia01
+Looking for part-time data or back-office work in St. John's during
+term, full-time in Spring 2027.
