@@ -10,4 +10,4 @@ Projects I can walk through in an interview:
 
 Looking for part-time data or back-office work in St. John's during term (up to 24 hours a week), full-time in Spring 2027.
 
-Certificates, Dec 2026: IBM Data, AI, and Cloud Computing Fundamentals on [Credly](https://www.credly.com/users/vasu-bhatia.6d1a80a4), plus AWS Cloud Essentials.
+Certificates, Dec 2026: IBM Data, AI, Cloud Computing, and Cybersecurity Fundamentals on [Credly](https://www.credly.com/users/vasu-bhatia.6d1a80a4), plus AWS Cloud Essentials.
