@@ -9,3 +9,5 @@ Three projects I can walk through in an interview:
 **[Import validator](https://github.com/Vasu121B/import-validator)** — checks sample transaction records from CSV, JSON, and XML before they load into SQLite. 500 records in, 494 clean, 6 rejected with a reason each.
 
 I'm looking for part-time data or back-office work in St. John's during term, and I can work full-time in Spring 2027.
+
+Certificates: IBM Data, AI, and Cloud Computing Fundamentals on [Credly](https://www.credly.com/users/vasu-bhatia.6d1a80a4), plus AWS Cloud Essentials, all Dec 2026.
